@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1971-find-if-path-exists-in-graph) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 ## Topological Sort
 |  |
 | ------- |
@@ -58,10 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0743-network-delay-time) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0871-minimum-number-of-refueling-stops) |
 | [1094-car-pooling](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1094-car-pooling) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 ## Shortest Path
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0743-network-delay-time) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 ## Array
 |  |
 | ------- |
@@ -77,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2857-count-pairs-of-points-with-distance-k](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/2857-count-pairs-of-points-with-distance-k) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3152-special-array-ii](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3152-special-array-ii) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3473-sum-of-k-subarrays-with-length-at-least-m](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3473-sum-of-k-subarrays-with-length-at-least-m) |
