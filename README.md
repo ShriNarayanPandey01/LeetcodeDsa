@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0172-factorial-trailing-zeroes) |
+| [0710-random-pick-with-blacklist](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0710-random-pick-with-blacklist) |
 | [1006-clumsy-factorial](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1006-clumsy-factorial) |
 | [1952-three-divisors](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1952-three-divisors) |
 ## Enumeration
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0710-random-pick-with-blacklist](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0710-random-pick-with-blacklist) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0871-minimum-number-of-refueling-stops) |
 | [1027-longest-arithmetic-subsequence](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1027-longest-arithmetic-subsequence) |
 | [1094-car-pooling](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1094-car-pooling) |
@@ -146,12 +148,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0096-unique-binary-search-trees) |
+| [0710-random-pick-with-blacklist](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0710-random-pick-with-blacklist) |
 | [1027-longest-arithmetic-subsequence](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1027-longest-arithmetic-subsequence) |
 | [3152-special-array-ii](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/3152-special-array-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0710-random-pick-with-blacklist](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0710-random-pick-with-blacklist) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1027-longest-arithmetic-subsequence](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1027-longest-arithmetic-subsequence) |
 | [2718-sum-of-matrix-after-queries](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/2718-sum-of-matrix-after-queries) |
@@ -165,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0710-random-pick-with-blacklist](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0710-random-pick-with-blacklist) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1094-car-pooling](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1094-car-pooling) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/2943-maximize-area-of-square-hole-in-grid) |
@@ -198,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/1616-split-two-strings-to-make-palindrome) |
+## Randomized
+|  |
+| ------- |
+| [0710-random-pick-with-blacklist](https://github.com/ShriNarayanPandey01/LeetcodeDsa/tree/master/0710-random-pick-with-blacklist) |
 <!---LeetCode Topics End-->
